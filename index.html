@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Rose Day, Rishi 🌹</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ffd6e8, #ff7aa2);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      color: #5a0f2e;
+      overflow: hidden;
+    }
+
+    /* INTRO */
+    .intro {
+      position: fixed;
+      inset: 0;
+      background: linear-gradient(135deg, #ff9ec4, #ff4f87);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      z-index: 10;
+      animation: fadeOut 1.2s ease forwards;
+      animation-delay: 3.4s;
+    }
+
+    .intro-rose {
+      font-size: 6.5rem;
+      animation: bloom 3s ease forwards;
+    }
+
+    .intro-text {
+      margin-top: 16px;
+      font-size: 1.5rem;
+      color: #fff;
+      opacity: 0;
+      animation: textFade 2s ease forwards;
+      animation-delay: 1.3s;
+    }
+
+    @keyframes bloom {
+      0% { transform: scale(0) rotate(-10deg); opacity: 0; }
+      60% { transform: scale(1.25) rotate(5deg); opacity: 1; }
+      100% { transform: scale(1) rotate(0deg); }
+    }
+
+    @keyframes textFade {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeOut {
+      to { opacity: 0; visibility: hidden; }
+    }
+
+    /* MAIN CARD */
+    .card {
+      background: #fff;
+      border-radius: 26px;
+      padding: 34px 30px;
+      max-width: 440px;
+      text-align: center;
+      box-shadow: 0 24px 44px rgba(0,0,0,0.18);
+      position: relative;
+      overflow: hidden;
+      animation: cardIn 1.2s ease forwards;
+      animation-delay: 3.6s;
+      opacity: 0;
+    }
+
+    @keyframes cardIn {
+      from { opacity: 0; transform: translateY(36px) scale(0.94); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2.3rem;
+    }
+
+    h1 span {
+      color: #ff2f73;
+    }
+
+    .rose {
+      font-size: 4.2rem;
+      margin: 18px 0;
+      animation: float 2.8s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    p {
+      font-size: 1.08rem;
+      line-height: 1.65;
+      margin: 14px 0;
+    }
+
+    .clingy {
+      font-weight: 700;
+      color: #e11d62;
+    }
+
+    button {
+      margin-top: 22px;
+      padding: 13px 26px;
+      border: none;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #ff2f73, #ff6fa1);
+      color: #fff;
+      font-size: 1.05rem;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(255,47,115,0.5);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    button:hover {
+      transform: translateY(-2px) scale(1.04);
+      box-shadow: 0 14px 32px rgba(255,47,115,0.65);
+    }
+
+    .footer {
+      margin-top: 20px;
+      font-size: 0.85rem;
+      opacity: 0.75;
+    }
+
+    .hidden {
+      display: none;
+      margin-top: 18px;
+      font-size: 1.02rem;
+      color: #b0124a;
+      animation: pop 0.45s ease forwards;
+    }
+
+    @keyframes pop {
+      from { transform: scale(0.9); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- INTRO -->
+  <div class="intro">
+    <div class="intro-rose">🌹</div>
+    <div class="intro-text">A rose for my favorite person, Rishi</div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="card">
+    <h1>Happy <span>Rose Day</span>, Rishi 🌹</h1>
+    <div class="rose">🌹</div>
+
+    <p>
+      This rose is for you because somehow you became my comfort,
+      my chaos, and my favorite notification — all at once.
+    </p>
+
+    <p class="clingy">
+      I’m not even pretending to be chill about you.
+      I like you a lot. I miss you easily. I get possessive in the softest way.
+      And yes — I absolutely want you close 😌💖
+    </p>
+
+    <p>
+      If this were us (because it kind of is),
+      I’d be the one stealing your hoodies,
+      holding your hand for no reason,
+      and choosing you — again and again.
+    </p>
+
+    <button onclick="showMessage()">Say it louder 💕</button>
+
+    <div id="extra" class="hidden">
+      🌸 Rishi, you’re my person.
+      My safe place. My favorite feeling.
+      And I’m very happily, very gayly yours 🌸
+    </div>
+
+    <div class="footer">
+      Made with too much affection and zero regrets 🌹
+    </div>
+  </div>
+
+  <script>
+    function showMessage() {
+      const el = document.getElementById('extra');
+      el.classList.toggle('hidden');
+    }
+  </script>
+</body>
+</html>
